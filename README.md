@@ -52,8 +52,10 @@ The app needs the Microsoft Edge WebView2 Runtime, which is normally included in
 
 ## Contact
 
-- X: https://x.com/denkikaiden
+- TwitterX: https://x.com/denkikaiden/all
 - Bluesky: https://bsky.app/profile/denkikaiden.com
+- Message board: https://bbs.denkikaiden.com/
+- Marshmallow (anonymous messages): https://marshmallow-qa.com/denkikaiden
 - BOOTH: https://denkikaiden.booth.pm/items/9183593
 
 ---
@@ -85,11 +87,11 @@ The app needs the Microsoft Edge WebView2 Runtime, which is normally included in
 
 ### アプリ版のインストール
 
-1. zip を展開し、`MarkDuo_(バージョン番号)_x64-setup.exe` をダブルクリックします（管理者の権限は必要ありません）。
-2. 「Windows によって PC が保護されました」と出たら、「詳細情報」→「実行」を押します（電子署名をしていないために出る表示です）。
+1. zip を展開し、`MarkDuo_(バージョン番号)_x64-setup.exe` をダブルクリックします。（管理者の権限は必要ありません）
+2. 「Windows によって PC が保護されました」と出たら、「詳細情報」→「実行」を押します。（電子署名をしていないために出る表示です）
 3. 画面の案内どおりに進めます。
 
-くわしい使い方は、zip の中の `はじめにお読みください.txt` にあります。
+くわしい使い方は、zip の中の `最初にお読み下さい.txt` にあります。
 
 ### ご利用について
 
@@ -100,6 +102,7 @@ The app needs the Microsoft Edge WebView2 Runtime, which is normally included in
 ### 連絡先
 
 でん⚡きかいでん
-- X：https://x.com/denkikaiden
-- Bluesky：https://bsky.app/profile/denkikaiden.com
-- 伝言板：https://bbs.denkikaiden.com/
+- TwitterX　https://x.com/denkikaiden/all
+- Bluesky　https://bsky.app/profile/denkikaiden.com
+- 伝言板　https://bbs.denkikaiden.com/
+- マシュマロ　https://marshmallow-qa.com/denkikaiden
